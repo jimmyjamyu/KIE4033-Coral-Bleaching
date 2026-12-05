@@ -1,0 +1,3 @@
+group_label,unit,n_samples,n_sites,n_sites_repeated,n_units,mean_bleaching,median_bleaching,zero_percent,first_year,last_year,rho_SSTA_DHW,n_pairs_SSTA_DHW,rho_Turbidity,n_pairs_Turbidity,source_restriction,window_start,window_end
+Malaysia,sample,2100,554,378,2100,1.9685761904761905,0.0,73.61904761904762,2003,2019,0.07855608306886518,2100,0.06728719123515524,2100,Reef_Check,2003,2019
+Malaysia,site,2100,554,378,554,1.8399618448138304,0.0,50.722021660649816,2003,2019,0.023764973556130803,554,0.04415078175327284,554,Reef_Check,2003,2019

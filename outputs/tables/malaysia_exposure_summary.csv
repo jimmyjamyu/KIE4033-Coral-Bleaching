@@ -1,0 +1,4 @@
+Exposure,n_samples,n_sites,median_bleaching,mean_bleaching,zero_percent
+Exposed,474,167,0.0,3.570400843881856,63.92405063291139
+Sheltered,1440,380,0.0,2.0027013888888887,76.875
+Sometimes,232,47,0.0,4.311422413793103,58.620689655172406

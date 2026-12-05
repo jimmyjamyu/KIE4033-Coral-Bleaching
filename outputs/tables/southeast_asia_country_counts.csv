@@ -1,0 +1,10 @@
+Country_Name,n_samples,n_sites,first_year,last_year,n_sites_repeated
+Brunei,56,41,2010,2016,12
+Cambodia,117,105,1998,2013,5
+East Timor,17,10,2004,2017,6
+Indonesia,946,401,1983,2020,216
+Myanmar,26,17,2003,2013,7
+Philippines,888,455,1994,2020,221
+Singapore,2,2,1998,1998,0
+Thailand,263,109,1990,2020,34
+Vietnam,238,98,1998,2010,69

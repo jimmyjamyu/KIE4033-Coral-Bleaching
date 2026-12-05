@@ -1,0 +1,25 @@
+exclusive_group,unit,band,n,percent
+Malaysia,sample,0%,1546,72.04100652376515
+Malaysia,sample,>0-10%,476,22.18080149114632
+Malaysia,sample,>10-50%,97,4.520037278657968
+Malaysia,sample,>50%,27,1.2581547064305685
+Malaysia,site,0%,281,47.30639730639731
+Malaysia,site,>0-10%,274,46.127946127946124
+Malaysia,site,>10-50%,28,4.713804713804714
+Malaysia,site,>50%,11,1.8518518518518519
+Other Southeast Asia,sample,0%,1585,62.08382295338817
+Other Southeast Asia,sample,>0-10%,656,25.695260477869173
+Other Southeast Asia,sample,>10-50%,168,6.580493537015276
+Other Southeast Asia,sample,>50%,144,5.640423031727379
+Other Southeast Asia,site,0%,615,49.676898222940224
+Other Southeast Asia,site,>0-10%,405,32.7140549273021
+Other Southeast Asia,site,>10-50%,107,8.64297253634895
+Other Southeast Asia,site,>50%,111,8.966074313408724
+Rest of world excluding Southeast Asia,sample,0%,6074,32.71924154277095
+Rest of world excluding Southeast Asia,sample,>0-10%,6658,35.86511527687998
+Rest of world excluding Southeast Asia,sample,>10-50%,3761,20.259642318465847
+Rest of world excluding Southeast Asia,sample,>50%,2071,11.156000861883214
+Rest of world excluding Southeast Asia,site,0%,1828,19.79426096372496
+Rest of world excluding Southeast Asia,site,>0-10%,3650,39.52355170546833
+Rest of world excluding Southeast Asia,site,>10-50%,2450,26.529507309149974
+Rest of world excluding Southeast Asia,site,>50%,1307,14.15268002165674
