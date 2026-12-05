@@ -1,0 +1,61 @@
+{
+  "random_seed": 4033,
+  "input_sha256": "78cc014b1e7887f26f4c44a40d4d9213212f3c6217541c6a1b69e723b61bfacb",
+  "input_md5": "42a6f10a6efa9e6b926d04b86b45a19f",
+  "dataset_version": "BCO-DMO Version 2, 2022-10-14",
+  "raw_rows": 41361,
+  "raw_columns": 62,
+  "global_samples": 23263,
+  "global_sites": 11067,
+  "exclusive_group_names": [
+    "Malaysia",
+    "Other Southeast Asia",
+    "Rest of world excluding Southeast Asia"
+  ],
+  "context_group_names": [
+    "Rest of world (all non-Malaysian locations)",
+    "Reef_Check 2003-2019 (non-Malaysian)"
+  ],
+  "reef_check_window_start": 2003,
+  "reef_check_window_end": 2019,
+  "sea_country_whitelist": [
+    "Brunei",
+    "Cambodia",
+    "East Timor",
+    "Timor-Leste",
+    "Indonesia",
+    "Laos",
+    "Lao PDR",
+    "Malaysia",
+    "Myanmar",
+    "Philippines",
+    "Singapore",
+    "Thailand",
+    "Vietnam",
+    "Viet Nam"
+  ],
+  "sea_present_countries": [
+    "Brunei",
+    "Cambodia",
+    "East Timor",
+    "Indonesia",
+    "Myanmar",
+    "Philippines",
+    "Singapore",
+    "Thailand",
+    "Vietnam"
+  ],
+  "malaysia_multiple_date_sites": 334,
+  "inference_run": false,
+  "unverified_numbers": [],
+  "python": "3.12.14",
+  "pandas": "3.0.1",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "decisions_for_group": [
+    "The non-Malaysian Reef_Check row overlaps the exclusive geographical groups.",
+    "The common source/window does not pair individual survey years or sites.",
+    "The site-level association is between pair-aligned site means.",
+    "The pooled Rest of world summaries/heatmap include Other Southeast Asia; the exclusive remainder does not."
+  ]
+}
