@@ -1,0 +1,849 @@
+{
+  "input_git_blob_sha": {
+    "bleaching_sites.csv": "83a58de9a9bd76763fc72bde48106302bb8eb266",
+    "malaysia_samples.csv": "fdd7bd702134d95a64d287fe3a9fb48be653a3cd",
+    "bleaching_samples.csv": "1a312d989c97e64ab2ab556ef84a079a99398bf5"
+  },
+  "versions": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1"
+  },
+  "seed": 4033,
+  "spatial_seed": 904033,
+  "random_generator": "portable LCG32 (1664525, 1013904223)",
+  "site_bootstrap_replicates": 5000,
+  "spatial_bootstrap_replicates": 5000,
+  "assumptions": {
+    "geography": {
+      "groups": [
+        {
+          "group": "Malaysia",
+          "n": 594,
+          "mean": 3.475317949540171,
+          "median": 0.08333333333333333,
+          "sd": 11.005291081330402,
+          "skew": 5.735936964742088,
+          "zero": 281,
+          "JB": 33949.11043102544,
+          "JB_p": 0.0
+        },
+        {
+          "group": "Other Southeast Asia",
+          "n": 1238,
+          "mean": 9.906550567278735,
+          "median": 0.034523809523809526,
+          "sd": 22.541518599378186,
+          "skew": 2.4649363582782944,
+          "zero": 615,
+          "JB": 2419.7556311870426,
+          "JB_p": 0.0
+        },
+        {
+          "group": "Rest of world excluding Southeast Asia",
+          "n": 9235,
+          "mean": 18.753134719274776,
+          "median": 5.5,
+          "sd": 25.156432415245938,
+          "skew": 1.4729368167591148,
+          "zero": 1828,
+          "JB": 3713.567607758146,
+          "JB_p": 0.0
+        }
+      ],
+      "brown_forsythe": {
+        "F": 146.09784643410637,
+        "p": 2.3652866440961182e-63
+      }
+    },
+    "restricted": {
+      "groups": [
+        {
+          "group": "MY",
+          "n": 554,
+          "mean": 1.8399618448138304,
+          "median": 0.0,
+          "sd": 4.953259532227552,
+          "skew": 8.051000975204545,
+          "zero": 281,
+          "JB": 246710.7581772922,
+          "JB_p": 0.0
+        },
+        {
+          "group": "non-MY",
+          "n": 3348,
+          "mean": 2.81897282649814,
+          "median": 0.0,
+          "sd": 8.47445785596192,
+          "skew": 5.965667755463653,
+          "zero": 1687,
+          "JB": 297192.17902973713,
+          "JB_p": 0.0
+        }
+      ],
+      "brown_forsythe": {
+        "F": 6.997148790950228,
+        "p": 0.00819671194891544
+      }
+    },
+    "exposure": {
+      "groups": [
+        {
+          "group": "Sheltered",
+          "n": 380,
+          "mean": 2.591369129773735,
+          "median": 0.05277777777777778,
+          "sd": 7.799359094186515,
+          "skew": 6.9987311690740235,
+          "zero": 179,
+          "JB": 61727.590512883246,
+          "JB_p": 0.0
+        },
+        {
+          "group": "Exposed",
+          "n": 167,
+          "mean": 4.650426733113859,
+          "median": 0.1111111111111111,
+          "sd": 14.518892937104575,
+          "skew": 4.484714961887482,
+          "zero": 82,
+          "JB": 3191.152944477839,
+          "JB_p": 0.0
+        },
+        {
+          "group": "Sometimes",
+          "n": 47,
+          "mean": 6.4467516655920925,
+          "median": 1.2063636363636363,
+          "sd": 16.70228746756343,
+          "skew": 3.884706561751152,
+          "zero": 20,
+          "JB": 522.7792205890207,
+          "JB_p": 3.0194971376513426e-114
+        }
+      ],
+      "brown_forsythe": {
+        "F": 3.9116888065978297,
+        "p": 0.020526788165731117
+      }
+    }
+  },
+  "RQ1": {
+    "H": 872.2189784698036,
+    "df": 2,
+    "p": 3.981578839463562e-190,
+    "rank_epsilon_squared": 0.07881971610968766,
+    "n": 11067,
+    "posthoc": [
+      {
+        "first": "Malaysia",
+        "second": "Other Southeast Asia",
+        "z": -3.266958955663,
+        "p": 0.001087094400317033,
+        "rank_biserial": -0.030866010672149558,
+        "mean_diff": -6.431232617738564,
+        "mean_diff_CI95": {
+          "ci": [
+            -7.962075164613778,
+            -4.891846641011139
+          ],
+          "valid": 5000
+        },
+        "p_holm": 0.001087094400317033
+      },
+      {
+        "first": "Malaysia",
+        "second": "Rest of world excluding Southeast Asia",
+        "z": -20.338136373024692,
+        "p": 5.913517038964871e-92,
+        "rank_biserial": -0.5015684730357173,
+        "mean_diff": -15.277816769734605,
+        "mean_diff_CI95": {
+          "ci": [
+            -16.245253402862048,
+            -14.198965048692532
+          ],
+          "valid": 5000
+        },
+        "p_holm": 1.1827034077929742e-91
+      },
+      {
+        "first": "Other Southeast Asia",
+        "second": "Rest of world excluding Southeast Asia",
+        "z": -23.056829632132935,
+        "p": 1.256253496255604e-117,
+        "rank_biserial": -0.39574763424598947,
+        "mean_diff": -8.84658415199604,
+        "mean_diff_CI95": {
+          "ci": [
+            -10.174047806757985,
+            -7.505110070306461
+          ],
+          "valid": 5000
+        },
+        "p_holm": 3.768760488766812e-117
+      }
+    ]
+  },
+  "RQ3": {
+    "H": 3.17134392881137,
+    "df": 2,
+    "p": 0.20481012175510685,
+    "rank_epsilon_squared": 0.0053479661531389035,
+    "n": 594,
+    "posthoc": [],
+    "exploratory_mean_intervals": [
+      {
+        "first": "Sheltered",
+        "second": "Exposed",
+        "mean_diff": -2.0590576033401238,
+        "CI95": {
+          "ci": [
+            -4.478005461755508,
+            0.1268427001024502
+          ],
+          "valid": 5000
+        }
+      },
+      {
+        "first": "Sheltered",
+        "second": "Sometimes",
+        "mean_diff": -3.8553825358183573,
+        "CI95": {
+          "ci": [
+            -9.213510179756634,
+            0.2710515535152287
+          ],
+          "valid": 5000
+        }
+      },
+      {
+        "first": "Exposed",
+        "second": "Sometimes",
+        "mean_diff": -1.7963249324782335,
+        "CI95": {
+          "ci": [
+            -7.440919187315018,
+            2.8288415549094306
+          ],
+          "valid": 5000
+        }
+      }
+    ]
+  },
+  "RQ1_direct_pairwise_sensitivity": [
+    {
+      "first": "Malaysia",
+      "second": "Other Southeast Asia",
+      "U": 356337.0,
+      "p": 0.25447186757215845,
+      "rank_biserial": -0.030866010672149558,
+      "mean_diff": -6.431232617738564,
+      "p_holm": 0.25447186757215845
+    },
+    {
+      "first": "Malaysia",
+      "second": "Rest of world excluding Southeast Asia",
+      "U": 1367095.5,
+      "p": 1.3992914524735927e-94,
+      "rank_biserial": -0.5015684730357173,
+      "mean_diff": -15.277816769734605,
+      "p_holm": 2.7985829049471855e-94
+    },
+    {
+      "first": "Other Southeast Asia",
+      "second": "Rest of world excluding Southeast Asia",
+      "U": 3454187.5,
+      "p": 4.577036293907201e-115,
+      "rank_biserial": -0.39574763424598947,
+      "mean_diff": -8.84658415199604,
+      "p_holm": 1.3731108881721603e-114
+    }
+  ],
+  "RQ1_sensitivity": {
+    "all_surveys": {
+      "U": 1723432.5,
+      "p": 4.719649369833813e-76,
+      "rank_biserial": -0.4459273340682679,
+      "mean_diff": -14.2320733170304,
+      "mean_diff_CI95": {
+        "ci": [
+          -15.21192447545048,
+          -13.169894464301954
+        ],
+        "valid": 5000
+      }
+    },
+    "reef_check_2003_2019": {
+      "U": 918053.5,
+      "p": 0.6837140948916683,
+      "rank_biserial": -0.01007390586114243,
+      "mean_diff": -0.9790109816843098,
+      "mean_diff_CI95": {
+        "ci": [
+          -1.4678461195027417,
+          -0.4520030341565517
+        ],
+        "valid": 5000
+      }
+    }
+  },
+  "RQ2": {
+    "SSTA_DHW": {
+      "within": [
+        {
+          "group": "Malaysia",
+          "n": 594,
+          "rho": 0.06995625747275783,
+          "CI95": {
+            "ci": [
+              -0.01675342137639715,
+              0.15026855051964177
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              -0.044163273467907486,
+              0.17856816085685817
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "group": "Other Southeast Asia",
+          "n": 1229,
+          "rho": 0.2945866924386627,
+          "CI95": {
+            "ci": [
+              0.2377193573347889,
+              0.34966636843845933
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              0.21594855804341542,
+              0.3685626663486617
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "group": "Rest of world excluding Southeast Asia",
+          "n": 9223,
+          "rho": 0.369304375106862,
+          "CI95": {
+            "ci": [
+              0.3509336963733357,
+              0.38738478571232465
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              0.3441029184722144,
+              0.3937954733472642
+            ],
+            "valid": 5000
+          }
+        }
+      ],
+      "between": [
+        {
+          "first": "Malaysia",
+          "second": "Other Southeast Asia",
+          "delta": -0.22463043496590487,
+          "CI95": {
+            "ci": [
+              -0.3267192964139365,
+              -0.12807013153518176
+            ],
+            "valid": 5000
+          },
+          "CI98_75": {
+            "ci": [
+              -0.3537969233903858,
+              -0.10280843332889865
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "first": "Malaysia",
+          "second": "Rest of world excluding Southeast Asia",
+          "delta": -0.2993481176341042,
+          "CI95": {
+            "ci": [
+              -0.3897997296216051,
+              -0.21800433181550907
+            ],
+            "valid": 5000
+          },
+          "CI98_75": {
+            "ci": [
+              -0.41133895928250674,
+              -0.19452497110364061
+            ],
+            "valid": 5000
+          }
+        }
+      ]
+    },
+    "Turbidity": {
+      "within": [
+        {
+          "group": "Malaysia",
+          "n": 594,
+          "rho": 0.1061363863483155,
+          "CI95": {
+            "ci": [
+              0.021444501347964978,
+              0.18685023613038287
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              -0.0042684607377359435,
+              0.2094600845259831
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "group": "Other Southeast Asia",
+          "n": 1237,
+          "rho": -0.13613841170206106,
+          "CI95": {
+            "ci": [
+              -0.1919645496734248,
+              -0.07896470610463377
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              -0.21075918127394674,
+              -0.06082342284632086
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "group": "Rest of world excluding Southeast Asia",
+          "n": 9232,
+          "rho": 0.1024359371099918,
+          "CI95": {
+            "ci": [
+              0.08184270471891246,
+              0.12330046591500599
+            ],
+            "valid": 5000
+          },
+          "CI99_1667": {
+            "ci": [
+              0.07503254929297751,
+              0.13017743154951159
+            ],
+            "valid": 5000
+          }
+        }
+      ],
+      "between": [
+        {
+          "first": "Malaysia",
+          "second": "Other Southeast Asia",
+          "delta": 0.24227479805037655,
+          "CI95": {
+            "ci": [
+              0.14059179718033174,
+              0.3419807168071433
+            ],
+            "valid": 5000
+          },
+          "CI98_75": {
+            "ci": [
+              0.11448860005038676,
+              0.36869524073667015
+            ],
+            "valid": 5000
+          }
+        },
+        {
+          "first": "Malaysia",
+          "second": "Rest of world excluding Southeast Asia",
+          "delta": 0.0037004492383237025,
+          "CI95": {
+            "ci": [
+              -0.08205334650566777,
+              0.08757247706473888
+            ],
+            "valid": 5000
+          },
+          "CI98_75": {
+            "ci": [
+              -0.10579958195582646,
+              0.10554423606630084
+            ],
+            "valid": 5000
+          }
+        }
+      ]
+    }
+  },
+  "RQ2_restricted": {
+    "SSTA_DHW": {
+      "n": [
+        554,
+        3344
+      ],
+      "rho": [
+        0.02376497355613093,
+        0.09910958118895756
+      ],
+      "delta": -0.07534460763282663
+    },
+    "Turbidity": {
+      "n": [
+        554,
+        3346
+      ],
+      "rho": [
+        0.04415078175327292,
+        0.009249156643997244
+      ],
+      "delta": 0.03490162510927568
+    }
+  },
+  "spatial_sensitivity": [
+    {
+      "block_degrees": 0.5,
+      "occupied_blocks": 1075,
+      "blocks_by_group": [
+        35,
+        174,
+        867
+      ],
+      "mean_comparison_order": [
+        "MY minus Other SEA",
+        "MY minus Outside SEA",
+        "Restricted MY minus non-MY",
+        "Exposed minus Sheltered",
+        "Sometimes minus Sheltered"
+      ],
+      "mean_diff_CI95": [
+        {
+          "ci": [
+            -9.812043115121647,
+            -3.3433461137355973
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -17.58266996875982,
+            -12.720386410271857
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -1.8356327081184827,
+            -0.007138740365922701
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -1.9633365055114902,
+            6.811496584671371
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            0.004988609335045574,
+            10.725413655624013
+          ],
+          "valid": 5000
+        }
+      ],
+      "correlation_comparison_order": [
+        "SSTA_DHW: MY minus Other Southeast Asia",
+        "SSTA_DHW: MY minus Rest of world excluding Southeast Asia",
+        "Turbidity: MY minus Other Southeast Asia",
+        "Turbidity: MY minus Rest of world excluding Southeast Asia"
+      ],
+      "correlation_diff_CI98_75": [
+        {
+          "ci": [
+            -0.45452207375468623,
+            -0.03631131306447933
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.5206349415724693,
+            -0.11959753383385613
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.06039465401874786,
+            0.494047183684155
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.2839336851055921,
+            0.24282443193226522
+          ],
+          "valid": 5000
+        }
+      ],
+      "restricted_correlation_order": [
+        "SSTA_DHW",
+        "Turbidity"
+      ],
+      "restricted_correlation_diff_CI97_5": [
+        {
+          "ci": [
+            -0.27326643950716384,
+            0.08902388892350778
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.2154628317393458,
+            0.2598283975070085
+          ],
+          "valid": 5000
+        }
+      ]
+    },
+    {
+      "block_degrees": 1,
+      "occupied_blocks": 663,
+      "blocks_by_group": [
+        21,
+        114,
+        530
+      ],
+      "mean_comparison_order": [
+        "MY minus Other SEA",
+        "MY minus Outside SEA",
+        "Restricted MY minus non-MY",
+        "Exposed minus Sheltered",
+        "Sometimes minus Sheltered"
+      ],
+      "mean_diff_CI95": [
+        {
+          "ci": [
+            -10.192653569236642,
+            -2.5280636499653477
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -17.797841390067784,
+            -12.064085443295808
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -1.9082845862839732,
+            0.2376692037167559
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -1.764784880345752,
+            7.355178880891493
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.9770005168747101,
+            12.188579594991385
+          ],
+          "valid": 5000
+        }
+      ],
+      "correlation_comparison_order": [
+        "SSTA_DHW: MY minus Other Southeast Asia",
+        "SSTA_DHW: MY minus Rest of world excluding Southeast Asia",
+        "Turbidity: MY minus Other Southeast Asia",
+        "Turbidity: MY minus Rest of world excluding Southeast Asia"
+      ],
+      "correlation_diff_CI98_75": [
+        {
+          "ci": [
+            -0.5044563192660398,
+            -0.015912924568054647
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.5753047151661921,
+            -0.10610271993044118
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.13504249922464717,
+            0.5072378808361749
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.3533390386109053,
+            0.2738809230062231
+          ],
+          "valid": 5000
+        }
+      ],
+      "restricted_correlation_order": [
+        "SSTA_DHW",
+        "Turbidity"
+      ],
+      "restricted_correlation_diff_CI97_5": [
+        {
+          "ci": [
+            -0.28432034955895236,
+            0.08119586241858393
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.2875234723959289,
+            0.27186420586653054
+          ],
+          "valid": 5000
+        }
+      ]
+    },
+    {
+      "block_degrees": 2,
+      "occupied_blocks": 401,
+      "blocks_by_group": [
+        16,
+        73,
+        316
+      ],
+      "mean_comparison_order": [
+        "MY minus Other SEA",
+        "MY minus Outside SEA",
+        "Restricted MY minus non-MY",
+        "Exposed minus Sheltered",
+        "Sometimes minus Sheltered"
+      ],
+      "mean_diff_CI95": [
+        {
+          "ci": [
+            -10.71139971736817,
+            -2.259399740956641
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -18.455630105906966,
+            -11.595914221017257
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -2.076209857316592,
+            0.02789758096377807
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -1.703895695505498,
+            8.840985296230818
+          ],
+          "valid": 4999
+        },
+        {
+          "ci": [
+            -0.8246034181374484,
+            12.977302520422214
+          ],
+          "valid": 5000
+        }
+      ],
+      "correlation_comparison_order": [
+        "SSTA_DHW: MY minus Other Southeast Asia",
+        "SSTA_DHW: MY minus Rest of world excluding Southeast Asia",
+        "Turbidity: MY minus Other Southeast Asia",
+        "Turbidity: MY minus Rest of world excluding Southeast Asia"
+      ],
+      "correlation_diff_CI98_75": [
+        {
+          "ci": [
+            -0.4873862106407189,
+            -0.020873897352754498
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.5628867244513532,
+            -0.10590245630952756
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.14302455405335202,
+            0.5360015437798561
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.3514413140491357,
+            0.3003820161153955
+          ],
+          "valid": 5000
+        }
+      ],
+      "restricted_correlation_order": [
+        "SSTA_DHW",
+        "Turbidity"
+      ],
+      "restricted_correlation_diff_CI97_5": [
+        {
+          "ci": [
+            -0.24982877328648506,
+            0.07266914574574752
+          ],
+          "valid": 5000
+        },
+        {
+          "ci": [
+            -0.2899166916819099,
+            0.28657936061059885
+          ],
+          "valid": 5000
+        }
+      ]
+    }
+  ]
+}
